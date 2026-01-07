@@ -1,0 +1,958 @@
+@media screen and (max-width:1100px) {
+    .gr-1 {
+        text-align: center;
+        line-height: 20px;
+        /* letter-spacing: 1px; */
+        padding-top: 20px;
+        font-size: 15px;
+        color: blue;
+        font-family: "Winky Sans", sans-serif;
+    }
+    #icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: white;
+        border: 2px solid rgb(7, 202, 137);
+        text-align: center;
+        padding-top: 15px;
+        margin-left: 72px;
+        margin-top: -40px;
+    }
+    .four-1 {
+        padding-left: 10px;
+        font-weight: bold;
+        font-size: 25px;
+        color: orange;
+        font-family: "Charm", cursive;
+    }
+    .four-2 {
+        padding-left: 10px;
+        padding-top: 10px;
+        font-size: 15px;
+        color: blue;
+    }
+    .four {
+        position: absolute;
+        z-index: 2;
+        width: 30%;
+        height: 300px;
+        background-color: white;
+        right: 300px;
+        top: 520px;
+        padding: 10px;
+    }
+    .four-3 {
+        padding-left: 10px;
+        padding-top: 10px;
+        font-size: 15px;
+        color: black;
+    }
+    #btn4 {
+        margin-left: 10px;
+        margin-top: 10px;
+        padding: 6px 10px;
+        background-color: orange;
+        color: white;
+        border-radius: 10px;
+    }
+    .ind-para {
+        font-size: 15px;
+        letter-spacing: 1px;
+        color: white;
+        padding-top: 5px;
+        font-family: "Kanit", sans-serif;
+    }
+    .industry {
+        width: 60%;
+        padding: 50px 10px;
+    }
+    .or-sec {
+        position: absolute;
+        z-index: 2;
+        width: 30%;
+        height: 300px;
+        background-color: white;
+        left: 200px;
+        top: 520px;
+        padding: 10px;
+    }
+    #btn7 {
+        margin-left: 10px;
+        margin-top: 10px;
+        padding: 6px 10px;
+        background-color: orange;
+        color: white;
+        border-radius: 10px;
+        font-family: "Kanit", sans-serif;
+    }
+    .or-head {
+        padding-left: 10px;
+        font-weight: bold;
+        font-size: 25px;
+        color: orange;
+        font-family: "Charm", cursive;
+    }
+    .or-para {
+        padding-left: 10px;
+        padding-top: 10px;
+        font-size: 15px;
+        color: blue;
+    }
+    .or-para1 {
+        padding-left: 10px;
+        padding-top: 10px;
+        font-size: 15px;
+        color: black;
+        font-family: "Kanit", sans-serif;
+    }
+    .nep1 {
+        color: white;
+        width: 50%;
+        padding: 80px 60px;
+    }
+    .nep1-heading {
+        font-size: 20px;
+        font-family: "Charm", cursive;
+    }
+    input[type="text"] {
+        width: 70%;
+        height: 35px;
+        margin: 10px 0px;
+        padding: 10px;
+        background-color: white;
+        border: 2px solid rgb(150, 148, 148);
+        margin-left: 60px;
+        font-family: "Kanit", sans-serif;
+    }
+    #msg {
+        width: 70%;
+        height: 80px;
+        padding: 20px 10px 0px 10px;
+        background-color: white;
+        border: 2px solid rgb(150, 148, 148);
+        margin-left: 60px;
+        margin-top: 10px;
+        font-size: 20px;
+        font-family: "Kanit", sans-serif;
+    }
+    #btn8 {
+        width: 70%;
+        height: 60px;
+        background-color: white;
+        text-align: center;
+        font-size: 20px;
+        padding-top: 15px;
+        color: black;
+        text-transform: uppercase;
+        border-radius: 5px;
+        margin-left: 60px;
+        margin-top: 10px;
+        font-family: "Kanit", sans-serif;
+    }
+}
+@media screen and (max-width:860px){
+    #icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: white;
+        border: 2px solid rgb(7, 202, 137);
+        text-align: center;
+        padding-top: 15px;
+        margin-left: 55px;
+        margin-top: -40px;
+    }
+    .gr-1 {
+        text-align: center;
+        /* line-height: 20px; */
+        /* letter-spacing: 1px; */
+        padding-top: 15px;
+        padding-left: 5px;
+        padding-right: 5px;
+        font-size: 13px;
+        color: blue;
+        font-family: "Winky Sans", sans-serif;
+    }
+    .industry {
+        width: 60%;
+        padding: 30px 10px;
+    }
+    .four-1 {
+        padding-left: 10px;
+        font-weight: bold;
+        font-size: 20px;
+        color: orange;
+        font-family: "Charm", cursive;
+    }
+    input[type="text"] {
+        width: 70%;
+        height: 35px;
+        margin: 10px 0px;
+        padding: 10px;
+        background-color: white;
+        border: 2px solid rgb(150, 148, 148);
+        margin-left: 50px;
+        font-family: "Kanit", sans-serif;
+    }
+    #msg {
+        width: 70%;
+        height: 80px;
+        padding: 20px 10px 0px 10px;
+        background-color: white;
+        border: 2px solid rgb(150, 148, 148);
+        margin-left: 50px;
+        margin-top: 10px;
+        font-size: 20px;
+        font-family: "Kanit", sans-serif;
+    }
+    #btn8 {
+        width: 70%;
+        height: 60px;
+        background-color: white;
+        text-align: center;
+        font-size: 20px;
+        padding-top: 15px;
+        color: black;
+        text-transform: uppercase;
+        border-radius: 5px;
+        margin-left: 50px;
+        margin-top: 10px;
+        font-family: "Kanit", sans-serif;
+    }
+}
+@media screen and (max-width:800px){
+    #icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: white;
+        border: 2px solid rgb(7, 202, 137);
+        text-align: center;
+        padding-top: 15px;
+        margin-left: 50px;
+        margin-top: -40px;
+    }
+    .gr-1 {
+        text-align: center;
+        /* line-height: 20px; */
+        /* letter-spacing: 1px; */
+        padding-top: 15px;
+        padding-left: 5px;
+        padding-right: 5px;
+        font-size: 11px;
+        color: blue;
+        font-family: "Winky Sans", sans-serif;
+    }
+    input[type="text"] {
+        width: 70%;
+        height: 35px;
+        margin: 10px 0px;
+        padding: 10px;
+        background-color: white;
+        border: 2px solid rgb(150, 148, 148);
+        margin-left: 45px;
+        font-family: "Kanit", sans-serif;
+    }
+    #msg {
+        width: 70%;
+        height: 80px;
+        padding: 20px 10px 0px 10px;
+        background-color: white;
+        border: 2px solid rgb(150, 148, 148);
+        margin-left: 45px;
+        margin-top: 10px;
+        font-size: 20px;
+        font-family: "Kanit", sans-serif;
+    }
+    #btn8 {
+        width: 70%;
+        height: 60px;
+        background-color: white;
+        text-align: center;
+        font-size: 20px;
+        padding-top: 15px;
+        color: black;
+        text-transform: uppercase;
+        border-radius: 5px;
+        margin-left: 45px;
+        margin-top: 10px;
+        font-family: "Kanit", sans-serif;
+    }
+    .nep1 {
+        color: white;
+        width: 50%;
+        padding: 80px 30px;
+    }
+}
+@media screen and (max-width:600px){
+    .new {
+        height: 400px;
+    }
+    .new::before{
+        height: 400px;
+    }
+    .heading-1 {
+        color: white;
+        font-size: 20px;
+        padding-top: 120px;
+        padding-left: 30px;
+        position: absolute;
+        z-index: 2;
+        font-family: "Poetsen One", sans-serif;
+        letter-spacing: 1px;
+    }
+.heading-para {
+    padding-left: 30px;
+    padding-top: 200px;
+    position: absolute;
+    font-size: 20px;
+    z-index: 2;
+    font-family: "Teko", sans-serif;
+    letter-spacing: 1px;
+}
+#btn1 {
+    position: absolute;
+    z-index: 2;
+    margin-left: 30px;
+    margin-top: 260px;
+    padding: 5px 10px;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    font-family: "Teko", sans-serif;
+    font-size: 15px;
+}
+.heading-2 {
+    text-align: center;
+    padding-top: 20px;
+    font-weight: bold;
+    color: black;
+    font-family: "Poetsen One", sans-serif;
+    letter-spacing: 1px;
+    font-size: 18px;
+}
+.para-2 {
+    text-align: center;
+    padding-top: 10px;
+    font-family: "Teko", sans-serif;
+    color: blue;
+    font-size: 12px;
+}
+.team-1{
+    height: 200px;
+}
+.team-2{
+    height: 200px;
+}
+.team-3{
+    height: 200px;
+}
+.inner-img {
+    height: 70px;
+    width: 100%;
+    background-color: orange;
+    margin-top: 200px;
+}
+.team-member {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+    height: 270px;
+}
+.img-para1 {
+    text-align: center;
+    color: white;
+    padding-top: 12px;
+    font-family: "Kanit", sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+}
+.img-para2 {
+    text-align: center;
+    color: white;
+    font-family: "Kanit", sans-serif;
+    font-size: 10px;
+}
+.dev h2 {
+    text-align: center;
+    color: orange;
+    font-size: 30px;
+    padding-top: 40px;
+    font-family: "Charm", cursive;
+}
+.dev {
+    background-color: gray;
+    width: 100%;
+    height: 760px;
+    margin-top: 30px;
+}
+.box-1 {
+    width: 40%;
+    height: 300px;
+}
+.box-2 {
+    width: 40%;
+}
+.box-3 {
+    width: 40%;
+}
+.box-4 {
+    width: 40%;
+}
+.boxes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+}
+.gr {
+    background-color: white;
+    height: 190px;
+}
+.foot-para {
+    text-align: center;
+    padding-top: 27px;
+    color: white;
+    font-family: "Kanit", sans-serif;
+    font-size: 10px;
+}
+.nep {
+    background-color: rgb(17, 17, 68);
+    width: 100%;
+    height: 720px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.nep1 {
+    color: white;
+    width: 100%;
+    padding: 10px 100px;
+}
+.nep2 {
+    background-color: orange;
+    width: 90%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+input[type="text"] {
+    width: 80%;
+    height: 40px;
+    margin: 12px 0px;
+    padding: 10px;
+    background-color: white;
+    border: 2px solid rgb(150, 148, 148);
+    margin-left: 45px;
+    font-family: "Kanit", sans-serif;
+}
+#msg {
+    width: 80%;
+    height: 80px;
+    padding: 20px 10px 0px 10px;
+    background-color: white;
+    border: 2px solid rgb(150, 148, 148);
+    margin-left: 45px;
+    margin-top: 10px;
+    font-size: 20px;
+    font-family: "Kanit", sans-serif;
+}
+#btn8 {
+    width: 80%;
+    height: 60px;
+    background-color: white;
+    text-align: center;
+    font-size: 20px;
+    padding-top: 15px;
+    color: black;
+    text-transform: uppercase;
+    border-radius: 5px;
+    margin-left: 45px;
+    margin-top: 15px;
+    font-family: "Kanit", sans-serif;
+}
+.nep1-heading {
+    font-size: 20px;
+    font-family: "Charm", cursive;
+    padding-top: 15px;
+}
+#icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    border: 2px solid rgb(7, 202, 137);
+    text-align: center;
+    padding-top: 15px;
+    margin-left: 80px;
+    margin-top: -40px;
+}
+.navigating {
+    background: rgb(5, 5, 59);
+    width: 100%;
+    height: 600px;
+}
+.navi {
+    background-color: orange;
+    height: 500px;
+    margin: 50px 30px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+.industry {
+    width: 100%;
+    padding: 10px 30px;
+}
+
+#quote {
+    color: white;
+    font-size: 20px;
+}
+.or-img {
+    background-image: url(image/claire-nakkachi-I9meM8YQ9DM-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 60%;
+    margin-top: 20px;
+    position: absolute;
+}
+.or-1 {
+    background-color: orange;
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    right: 60px;
+    top: 100px;
+}
+.or-2 {
+    background-color: orange;
+    position: absolute;
+    width: 80px;
+    height: 200px;
+    left: 70px;
+    top: 280px;
+}
+.or-sec {
+    position: absolute;
+    z-index: 2;
+    width: 38%;
+    height: 230px;
+    background-color: white;
+    left: 150px;
+    top: 350px;
+    padding: 10px;
+}
+.or-head {
+    padding-left: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    color: orange;
+    font-family: "Charm", cursive;
+}
+.or-para {
+    padding-left: 10px;
+    padding-top: 5px;
+    font-size: 10px;
+    color: blue;
+}
+.or-para1 {
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 10px;
+    color: black;
+    font-family: "Kanit", sans-serif;
+}
+#btn7{
+    font-size: 10px;
+}
+#sec7 {
+    height: 600px;
+}
+.three {
+    background-image: url(image/claire-nakkachi-I9meM8YQ9DM-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 60%;
+    margin-top: 50px;
+    position: absolute;
+}
+.one {
+    background-color: orange;
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    right: 50px;
+}
+.two {
+    background-color: orange;
+    position: absolute;
+    width: 160px;
+    height: 200px;
+    left: 70px;
+    top: 320px;
+}
+.four {
+    position: absolute;
+    z-index: 2;
+    width: 40%;
+    height: 220px;
+    background-color: white;
+    right: 110px;
+    top: 370px;
+    padding: 10px;
+}
+.four-1 {
+    padding-left: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    color: orange;
+    font-family: "Charm", cursive;
+}
+.four-2 {
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 10px;
+    color: blue;
+}
+#sec5 {
+    height: 650px;
+}
+
+}
+@media screen and (max-width:450px){
+    .new {
+        height: 300px;
+    }
+    .new::before{
+        height: 300px;
+    }
+    .heading-1 {
+        color: white;
+        font-size: 20px;
+        padding-top: 50px;
+        padding-left: 30px;
+        position: absolute;
+        z-index: 2;
+        font-family: "Poetsen One", sans-serif;
+        letter-spacing: 1px;
+    }
+.heading-para {
+    padding-left: 30px;
+    padding-top: 130px;
+    position: absolute;
+    font-size: 15px;
+    z-index: 2;
+    font-family: "Teko", sans-serif;
+    letter-spacing: 1px;
+}
+#btn1 {
+    position: absolute;
+    z-index: 2;
+    margin-left: 30px;
+    margin-top: 180px;
+    padding: 5px 10px;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    font-family: "Teko", sans-serif;
+    font-size: 15px;
+}  
+.team-member {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+    height: 900px;
+}
+.team-1{
+    width: 80%;
+}
+.team-2{
+    width: 80%;
+}
+.team-3{
+    width: 80%;
+}
+.dev {
+    background-color: gray;
+    width: 100%;
+    height: 830px;
+    margin-top: 30px;
+}
+.gr {
+    background-color: white;
+    height: 230px;
+}
+.box-1 {
+    width: 40%;
+    height: 320px;
+}
+.boxes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    margin-top: 30px;
+}
+#icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    border: 2px solid rgb(7, 202, 137);
+    text-align: center;
+    padding-top: 15px;
+    margin-left: 60px;
+    margin-top: -40px;
+}
+.nep1 {
+    color: white;
+    width: 100%;
+    padding: 10px 80px;
+}
+.nep1-heading {
+    font-size: 15px;
+    font-family: "Charm", cursive;
+    padding-top: 15px;
+}
+.ind-para {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: white;
+    padding-top: 5px;
+    font-family: "Kanit", sans-serif;
+}
+#sec7 .container {
+    padding: 70px;
+    position: relative;
+    z-index: 1;
+}
+.or-img {
+    background-image: url(image/claire-nakkachi-I9meM8YQ9DM-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 70%;
+    margin-top: 20px;
+    position: absolute;
+}
+.or-1 {
+    background-color: orange;
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    right: 20px;
+    top: 50px;
+}
+.or-2 {
+    background-color: orange;
+    position: absolute;
+    width: 60px;
+    height: 200px;
+    left: 30px;
+    top: 230px;
+}
+.or-sec {
+    position: absolute;
+    z-index: 2;
+    width: 48%;
+    height: 230px;
+    background-color: white;
+    left: 90px;
+    top: 330px;
+    padding: 10px;
+}
+#sec5 .container {
+    padding: 70px;
+    position: relative;
+    z-index: 1;
+}
+.three {
+    background-image: url(image/claire-nakkachi-I9meM8YQ9DM-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 70%;
+    margin-top: 50px;
+    position: absolute;
+}
+.one {
+    background-color: orange;
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    right: 20px;
+}
+.four {
+    position: absolute;
+    z-index: 2;
+    width: 40%;
+    height: 220px;
+    background-color: white;
+    right: 70px;
+    top: 370px;
+    padding: 10px;
+}
+.two {
+    background-color: orange;
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    left: 30px;
+    top: 300px;
+}
+
+}
+@media screen and (max-width:400px){
+    .team-1{
+        width: 90%;
+    }
+    .team-2{
+        width: 90%;
+    }
+    .team-3{
+        width: 90%;
+    }
+    .box-1 {
+        width: 80%;
+        height: 270px;
+    }
+    .box-2{
+        width: 80%;
+        height: 270px;
+    }
+
+    .box-3{
+        width: 80%;
+        height: 270px;
+    }
+
+    .box-4 {
+        width: 80%;
+        height: 270px;
+    }
+    .dev {
+        background-color: gray;
+        width: 100%;
+        height: 1340px;
+        margin-top: 30px;
+    }
+    .gr {
+        background-color: white;
+        height: 180px;
+    }
+    input[type="text"] {
+        width: 80%;
+        height: 40px;
+        margin: 12px 0px;
+        padding: 10px;
+        background-color: white;
+        border: 2px solid rgb(150, 148, 148);
+        margin-left: 35px;
+        font-family: "Kanit", sans-serif;
+    }
+    #msg {
+        width: 80%;
+        height: 80px;
+        padding: 20px 10px 0px 10px;
+        background-color: white;
+        border: 2px solid rgb(150, 148, 148);
+        margin-left: 35px;
+        margin-top: 10px;
+        font-size: 15px;
+        font-family: "Kanit", sans-serif;
+    }
+    #btn8 {
+        width: 80%;
+        height: 60px;
+        background-color: white;
+        text-align: center;
+        font-size: 15px;
+        padding-top: 15px;
+        color: black;
+        text-transform: uppercase;
+        border-radius: 5px;
+        margin-left: 35px;
+        margin-top: 15px;
+        font-family: "Kanit", sans-serif;
+    }
+    #sec5 .container {
+        padding: 60px;
+        position: relative;
+        z-index: 1;
+    }
+    .four-1 {
+        padding-left: 10px;
+        font-weight: bold;
+        font-size: 10px;
+        color: orange;
+        font-family: "Charm", cursive;
+    }
+    .nep1 {
+        color: white;
+        width: 100%;
+        padding: 10px 70px;
+    }
+    #icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: white;
+        border: 2px solid rgb(7, 202, 137);
+        text-align: center;
+        padding-top: 15px;
+        margin-left: 120px;
+        margin-top: -40px;
+    }
+    .nep1-heading {
+        font-size: 12px;
+        font-family: "Charm", cursive;
+        padding-top: 15px;
+    }
+    .four-3 {
+        padding-left: 10px;
+        padding-top: 10px;
+        font-size: 10px;
+        color: black;
+    }
+
+}
+@media screen and (max-width:350px){
+    #icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: white;
+        border: 2px solid rgb(7, 202, 137);
+        text-align: center;
+        padding-top: 15px;
+        margin-left: 110px;
+        margin-top: -40px;
+    }   
+    .heading-2 {
+        text-align: center;
+        padding-top: 20px;
+        font-weight: bold;
+        color: black;
+        font-family: "Poetsen One", sans-serif;
+        letter-spacing: 1px;
+        font-size: 15px;
+    }
+    .para-2 {
+        text-align: center;
+        padding-top: 10px;
+        font-family: "Teko", sans-serif;
+        color: blue;
+        font-size: 10px;
+    }
+}

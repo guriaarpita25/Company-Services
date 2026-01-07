@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Form + List (JSONPlaceholder)</title>
+  <style>
+    body {
+      font-family: Arial;
+      max-width: 600px;
+      margin: auto;
+      padding: 20px;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+    }
+    .card {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Add Post</h2>
+
+  <!-- FORM -->
+  <form>
+    <input type="text" id="title" name="title" placeholder="Title" required />
+    <input type="text" id="name" name="name" placeholder="name" required />
+    <input name="gender" value="male" type="radio" /> Male
+    <input name="gender" value="female" type="radio" /> Female
+    <textarea name="body" id="body" placeholder="Description" required></textarea>
+    <button type="button" onclick="onSUbmit()">Submit</button>
+  </form>
+
+
+
+
+
+  <form id="postForm">
+    <input type="text" name="title" placeholder="Title" required />
+    <input type="text" name="name" placeholder="Name" required />
+
+    <textarea name="body" placeholder="Description" required></textarea>
+
+    <p>Gender:</p>
+    <input type="radio" name="gender" value="male" /> Male
+    <input type="radio" name="gender" value="female" /> Female
+
+    <p>Hobby:</p>
+    <input type="checkbox" name="hobby" value="Reading" /> Reading
+    <input type="checkbox" name="hobby" value="Music" /> Music
+    <input type="checkbox" name="hobby" value="Sports" /> Sports
+
+    <p>Upload File:</p>
+    <input type="file" name="file" />
+
+    <button type="submit">Submit</button>
+    </form>
+
+  <hr />
+  <script>
+  
+    // 🔹 Submit form using FormData or Form-serialize
+    postForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+    const form = document.getElementById("postForm");
+    const formData = new FormData(form);
+
+    const hobbies = formData.getAll("hobby");
+    formData.append("hobby",JSON.stringify(hobbies))
+    formData.append("school_nane","test")
+
+      fetch("https://jsonplaceholder.typicode.com/posts", {
+        method: "POST",
+        body: formData
+      })
+      .then(res => res.json())
+        .then(result => {
+          console.log("res", result)
+          postForm.reset();
+          loadPosts()
+        })
+        .catch(err => console.error(err));
+    });
+
+
+
+
+
+
+    const postAPIURL = 'test.com/api'
+    function onSUbmit() {
+        const titleValue = document.getElementById('title').value;
+        const name = document.getElementById('name').value;
+        const bodyValue = document.getElementById('body').value;
+
+        const payload = {
+            title: titleValue,
+            name: name,
+            body: bodyValue
+        }
+// test.com/api/users
+        fetch( postAPIURL + '/users', {
+            method: "POST",
+            headers: {
+            "Content-Type": "application/json"
+            },
+            body: JSON.stringify(payload)
+        })
+        .then(res => res.json())
+            .then(result => {
+            console.log("res", result)
+            postForm.reset();
+            loadPosts()
+            })
+            .catch(err => console.error(err));
+
+    }
+
+
+  </script>
+
+</body>
+</html>

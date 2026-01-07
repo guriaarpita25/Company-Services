@@ -1,0 +1,589 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.right {
+    display: block;
+    padding-right: 30px;
+    color: blue;
+    font-size: 25px;
+    padding-top: 10px;
+}
+
+.lg {
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    padding-left: 30px;
+    padding-top: 10px;
+    font-family: "Poetsen One", sans-serif;
+
+}
+
+/* header part end */
+/* sec1 start here */
+.new {
+    background-image: url("image/bg\ img.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 500px;
+    margin-top: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.new::before {
+    content: "";
+    background-color: blue;
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    z-index: 2;
+    opacity: 0.3;
+}
+
+.heading-1 {
+    color: white;
+    font-size: 30px;
+    padding-top: 150px;
+    padding-left: 30px;
+    position: absolute;
+    z-index: 2;
+    font-family: "Poetsen One", sans-serif;
+    letter-spacing: 1px;
+}
+
+.heading-para {
+    padding-left: 30px;
+    padding-top: 260px;
+    position: absolute;
+    font-size: 20px;
+    z-index: 2;
+    font-family: "Teko", sans-serif;
+    letter-spacing: 1px;
+    color: orangered;
+}
+
+#btn1 {
+    position: absolute;
+    z-index: 2;
+    margin-left: 30px;
+    margin-top: 320px;
+    padding: 5px 20px;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    font-family: "Teko", sans-serif;
+    font-size: 18px;
+}
+
+#btn1:hover {
+    background-color: brown;
+    color: black;
+    text-decoration: underline;
+}
+
+/* sec2 start here */
+.heading-2 {
+    text-align: center;
+    padding-top: 20px;
+    font-weight: bold;
+    color: black;
+    font-family: "Poetsen One", sans-serif;
+    letter-spacing: 1px;
+}
+
+.para-2 {
+    text-align: center;
+    padding-top: 10px;
+    font-family: "Teko", sans-serif;
+    color: blue;
+}
+
+/* sec3 start here */
+#sec3{
+    margin-top: 40px;
+}
+.team-member {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    margin-top: 10px;
+    height: 330px;
+}
+
+.team-1 {
+    background-image: url(image/img1.webp);
+    width: 30%;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+}
+
+.team-2 {
+    width: 30%;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    background-image: url(image/img2.webp);
+}
+
+.team-3 {
+    width: 30%;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    background-image: url(image/img3.jpg);
+}
+
+.inner-img {
+    height: 70px;
+    width: 100%;
+    background-color: orange;
+    margin-top: 250px;
+}
+
+.img-para1 {
+    text-align: center;
+    color: white;
+    padding-top: 8px;
+    font-family: "Kanit", sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.img-para2 {
+    text-align: center;
+    color: white;
+    font-family: "Kanit", sans-serif;
+}
+
+.lo {
+    text-align: center;
+    padding-top: 10px;
+    font-family: "Kanit", sans-serif;
+}
+
+/* sec4 start here */
+.dev {
+    background-color: gray;
+    width: 100%;
+    height: 500px;
+    margin-top: 30px;
+}
+
+.dev h2 {
+    text-align: center;
+    color: orange;
+    font-size: 40px;
+    padding-top: 40px;
+    font-family: "Charm", cursive;
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.or {
+    background-color: orange;
+    height: 90px;
+}
+
+.gr {
+    background-color: white;
+    height: 250px;
+}
+
+.box-1 {
+    width: 20%;
+}
+
+.box-2 {
+    width: 20%;
+}
+
+.box-3 {
+    width: 20%;
+}
+
+.box-4 {
+    width: 20%;
+}
+
+#icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    border: 2px solid rgb(7, 202, 137);
+    text-align: center;
+    padding-top: 15px;
+    margin-left: 110px;
+    margin-top: -40px;
+
+}
+
+.or h3 {
+    text-align: center;
+    padding-top: 15px;
+    color: white;
+    font-family: "Teko", sans-serif;
+}
+
+.gr-1 {
+    text-align: center;
+    line-height: 20px;
+    letter-spacing: 1px;
+    padding-top: 20px;
+    font-size: 18px;
+    color: blue;
+    font-family: "Winky Sans", sans-serif;
+}
+
+.gr-2 {
+    text-align: center;
+    font-weight: bold;
+    color: black;
+    padding-top: 20px;
+    text-decoration: underline;
+    font-size: 20px;
+    font-family: "Teko", sans-serif;
+}
+
+
+/* section5 starts here */
+#sec5 {
+    height: 850px;
+}
+
+#sec5 .container {
+    padding: 120px;
+    position: relative;
+    z-index: 1;
+}
+
+.three {
+    background-image: url("image/claire-nakkachi-I9meM8YQ9DM-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 80%;
+    margin-top: 50px;
+    position: absolute;
+}
+
+.four {
+    position: absolute;
+    z-index: 2;
+    width: 30%;
+    height: 300px;
+    background-color: white;
+    right: 300px;
+    top: 520px;
+    padding: 30px;
+}
+
+.four-1 {
+    padding-left: 10px;
+    font-weight: bold;
+    font-size: 30px;
+    color: orange;
+    font-family: "Charm", cursive;
+
+}
+
+.four-2 {
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 18px;
+    color: blue;
+}
+
+.four-3 {
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 18px;
+    color: black;
+}
+.four-3 span{
+    text-decoration: underline;
+}
+#btn4 {
+    margin-left: 10px;
+    margin-top: 20px;
+    padding: 6px 20px;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+}
+#btn4:hover{
+    background-color: orangered;
+    color: azure;
+    text-decoration: underline;
+}
+.one {
+    background-color: orange;
+    position: absolute;
+    width: 400px;
+    height: 450px;
+    right: 80px;
+}
+
+.two {
+    background-color: orange;
+    position: absolute;
+    width: 600px;
+    height: 300px;
+    left: 50px;
+    top: 420px;
+}
+/* #sec6 start here */
+.navigating{
+    background: rgb(5, 5, 59);
+    width: 100%;
+    height: 400px;
+}
+.navi{
+    background-color: orange;
+    height: 280px;
+    margin: 50px 70px;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+   
+}
+.imgsec{
+    background-image: url(image/img1.webp);
+    background-size: cover;
+    background-position: center;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin: 50px 10px;
+}
+.industry{
+    width: 60%;
+    padding: 40px 10px;
+}
+#quote{
+    color: white;
+    font-size: 30px;
+}
+.ind-para{
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: white;
+    padding-top: 5px;
+    font-family: "Kanit", sans-serif;
+}
+.ind-para1{
+    font-size: 18px;
+    color: white;
+    padding-top: 5px;
+    font-family: "Kanit", sans-serif;
+}
+/* sec7 start here */
+#sec7 {
+    height: 850px;
+}
+
+#sec7 .container {
+    padding: 120px;
+    position: relative;
+    z-index: 1;
+}
+
+.or-img {
+    background-image: url("image/claire-nakkachi-I9meM8YQ9DM-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 80%;
+    margin-top: 20px;
+    position: absolute;
+}
+.or-sec{
+    position: absolute;
+    z-index: 2;
+    width: 30%;
+    height: 300px;
+    background-color: white;
+    left: 200px;
+    top: 520px;
+    padding: 30px; 
+}
+.or-1 {
+    background-color: orange;
+    position: absolute;
+    width: 400px;
+    height: 450px;
+    right: 60px;
+    top: 70px;
+
+}
+
+.or-2 {
+    background-color: orange;
+    position: absolute;
+    width: 200px;
+    height: 300px;
+    left: 50px;
+    top: 420px;
+}
+.or-head {
+    padding-left: 10px;
+    font-weight: bold;
+    font-size: 30px;
+    color: orange;
+    font-family: "Charm", cursive;
+
+}
+
+.or-para {
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 18px;
+    color: blue;
+}
+
+.or-para1{
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 18px;
+    color: black;
+    font-family: "Kanit", sans-serif;
+}
+.or-para1 span{
+    text-decoration: underline;
+    font-family: "Kanit", sans-serif;
+}
+#btn7{
+    margin-left: 10px;
+    margin-top: 20px;
+    padding: 6px 20px;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    font-family: "Kanit", sans-serif;
+}
+#btn7:hover{
+    background-color: orangered;
+    color: azure;
+    text-decoration: underline;
+}
+.nep{
+    background-color: rgb(17, 17, 68);
+    width: 100%;
+    height: 400px;
+    display: flex;
+}
+.nep1{
+    color: white;
+    width: 50%;
+    padding: 80px 100px;
+}
+.nep1-heading{
+    font-size: 25px;
+    font-family: "Charm", cursive;
+
+}
+.nep1-para{
+    padding-top: 15px;
+    font-size: 18px;
+    font-family: "Kanit", sans-serif;
+}
+.nep2{
+    background-color: orange;
+width: 40%;
+margin-top: 20px;
+margin-bottom: 20px;
+}
+.icons{
+    padding-top: 15px;
+    font-size: 20px;
+    color: orangered;
+}
+.fa-twitter{
+padding-left: 10px;
+}
+.fa-instagram{
+padding-left: 10px;
+}
+input[type="text"] {
+    width: 70%;
+    height: 35px;
+   margin: 10px 0px;
+    padding: 10px;
+    background-color: white;
+    border: 2px solid rgb(150, 148, 148);
+    margin-left: 80px;
+    font-family: "Kanit", sans-serif;
+}
+
+#msg {
+    width: 70%;
+    height: 80px;
+    padding: 20px 10px 0px 10px;
+    background-color:white;
+    border: 2px solid rgb(150, 148, 148);
+    margin-left: 80px;
+    margin-top: 10px;
+    font-size: 20px;
+    font-family: "Kanit", sans-serif;
+}
+#btn8{
+    width: 70%;
+    height: 60px;
+    background-color: white;
+    text-align: center;
+    font-size: 20px;
+    padding-top: 15px;
+    color:black;
+    text-transform: uppercase;
+   border-radius: 5px;
+    margin-left: 80px;
+    margin-top: 10px;
+    font-family: "Kanit", sans-serif;
+
+}
+
+#btn8:hover{
+    background-color: cadetblue;
+}
+/* footer part css */
+.foot1{
+    background-color: rgb(15, 15, 119);
+    width: 100%;
+    height: 90px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.foot-para{
+    text-align: center;
+    padding-top: 20px;
+    color: white;
+    font-family: "Kanit", sans-serif;
+}
